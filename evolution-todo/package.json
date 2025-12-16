@@ -1,0 +1,13 @@
+{
+  "name": "evolution-todo",
+  "version": "1.0.0",
+  "description": "A simple todo app",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}</content>
+<parameter name="filePath">c:\Users\Computer World\Desktop\hackathon 2\evolution-todo\package.json
